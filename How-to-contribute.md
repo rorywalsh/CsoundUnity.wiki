@@ -43,7 +43,7 @@ Create there your scene(s) and their related scripts.
  
 Please use namespaces to avoid conflicts with other samples. An example for a namespace could be: 
 
-`CsoundUnity.Samples.< your sample folder name >`.
+`CsoundUnity.Samples.< your sample folder name >`
 
 When you're happy with your scene(s), copy the whole containing folder to the *Samples~* folder inside the CsoundUnity package.
 This is a special folder that won't appear in the Unity editor, hence it will be possible to import the samples back using the Package Manager.
@@ -58,7 +58,10 @@ There you should add this structure to the existing list:
 }
 ```
 
-If you want to make changes to the scene(s) after copying, you can reimport the sample in the project using the Package Manager (delete the existing folder first). You will see it being imported in your Unity project at: `Assets\Samples\CsoundUnity\< current CsoundUnity version >\< your sample folder name >`.
+If you want to make changes to the scene(s) after copying, you can reimport the sample in the project using the Package Manager (delete the existing folder first). You will see it being imported in your Unity project at: 
+
+`Assets\Samples\CsoundUnity\< current CsoundUnity version >\< your sample folder name >`
+
 Make your changes, and copy the whole folder back to the *Samples~* folder again.
 
 Now you're ready to create a pull request to submit your new scene(s).
