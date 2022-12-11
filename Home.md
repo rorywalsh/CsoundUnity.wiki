@@ -2,7 +2,7 @@ Welcome to the CsoundUnity wiki!
 
 Here you will find information about this project, the status of its development and how to contribute.
 
-* Overview
+* [Overview](https://github.com/rorywalsh/CsoundUnity/wiki/Overview)
 * Key features
 * How to contribute
 * Roadmap
