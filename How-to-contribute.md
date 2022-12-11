@@ -41,7 +41,9 @@ The limitations of the samples that can be submitted are:
 Create a folder in your Unity project (any location is fine), with a descriptive name. Usually our folder names are the categories of the samples, meaning that a single folder can contain multiple Unity scenes, showcasing different behaviours within the same context.  
 Create there your scene(s) and their related scripts.  
  
-Please use namespaces to avoid conflicts with other samples. An example for a namespace could be: `CsoundUnity.Samples.< your sample folder name >`.
+Please use namespaces to avoid conflicts with other samples. An example for a namespace could be: 
+
+`CsoundUnity.Samples.< your sample folder name >`.
 
 When you're happy with your scene(s), copy the whole containing folder to the *Samples~* folder inside the CsoundUnity package.
 This is a special folder that won't appear in the Unity editor, hence it will be possible to import the samples back using the Package Manager.
