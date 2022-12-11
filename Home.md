@@ -4,5 +4,5 @@ Here you will find information about this project, the status of its development
 
 * [Overview](https://github.com/rorywalsh/CsoundUnity/wiki/Overview)
 * [Key features](https://github.com/rorywalsh/CsoundUnity/wiki/Key-features)
-* How to contribute
+* [How to contribute](https://github.com/rorywalsh/CsoundUnity/wiki/How-to-contribute)
 * Roadmap
