@@ -31,7 +31,7 @@ If you have an idea for a sample scene that should be in the CsoundUnity samples
 
 The limitations of the samples that can be submitted are:
 
-* no dependencies to other packages or scripts, everything should be contained in single folder
+* no dependencies to other packages or scripts, everything should be contained in a single folder
 * no Unity project settings should be changed at any time
 * additional asset files should be the smallest possible: we want to showcase CsoundUnity capabilities, we're not focusing on fancy visuals.
 * possibly they should work on every supported platform (this is not really a requirement but a nice to have)
