@@ -1,6 +1,6 @@
 CsoundUnity is a toolkit for integrating the audio programming language Csound into the Unity game engine. This allows developers to use Csound to create interactive, dynamic audio for their Unity projects.  
 
-It implements most of the [Csound API](https://csound.com/docs/api/index.html), and it is heavily based on the on Richard Henninger's Csound6Net .NET wrapper.  
+It implements most of the [Csound API](https://csound.com/docs/api/index.html), and it is heavily based on Richard Henninger's Csound6Net .NET wrapper.  
 
 CsoundUnity is a component that can be added to any GameObject in a scene, and seemlessly integrate into Unity's built-in audio system.
 It extends Unity's audio API by creating Csound-based AudioSource objects that can interact and exist alongside regular AudioSource objects.  
